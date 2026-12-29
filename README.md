@@ -12,32 +12,24 @@
 </p>
 
 <p align="center">
-  <img src="banner.png" width="100%" alt="Cheremi Checo Domínguez, Software Developer y fundador de CH Solutions">
+  <img src="banner.png" width="100%" alt="Cheremi Checo Domínguez">
 </p>
 
 ---
 
 ## 👨‍💻 Sobre mí
 
-Soy **desarrollador de software** y fundador de **CH Solutions**. Desarrollo **backend, frontend, aplicaciones de escritorio, soluciones web y bases de datos**, con un enfoque creciente en **ciberseguridad**.
+Soy **desarrollador de software** con experiencia en desarrollo **backend, frontend, aplicaciones de escritorio, soluciones web y bases de datos**, además de un creciente enfoque en **ciberseguridad**.
 
-**Mi trayectoria**
+Mi camino en la programación comenzó a mediados de **2012 con Java**. Desde entonces he trabajado y experimentado con diferentes lenguajes y tecnologías, incluyendo **C, C#, Visual Basic, JavaScript, Delphi, Python, SQL y Assembly**.
 
-Empecé a programar a mediados de **2012 con Java**. Desde entonces he trabajado y experimentado con **C, C#, Visual Basic, JavaScript, Delphi, Python, SQL y Assembly**, entre otras tecnologías.
+Entre **2019 y 2021** profundicé especialmente en **C# y Python**, y desde 2021 Python se convirtió en una de mis principales herramientas para desarrollar aplicaciones y soluciones de software. Aun así, considero que el lenguaje es una herramienta y el problema es lo que realmente importa; por eso utilizo la tecnología que mejor se adapta a cada proyecto.
 
-Entre **2019 y 2021** profundicé especialmente en **C# y Python**, y desde 2021 Python es una de mis principales herramientas para crear aplicaciones y soluciones de software.
+En **2021** comencé mi etapa como freelancer, trabajando inicialmente en Fiverr hasta 2023 y posteriormente en Upwork.
 
-En **2021** comencé como freelancer en Fiverr, donde trabajé hasta 2023, y posteriormente continué en Upwork.
+En **julio de 2023** fundé **[CH Solutions](https://chsolutionsoficial.github.io/)**, una iniciativa enfocada en el desarrollo de software y la creación de soluciones tecnológicas.
 
-En **julio de 2023** fundé **[CH Solutions](https://chsolutionsoficial.github.io/)**, una iniciativa dedicada al desarrollo de software y a la creación de soluciones tecnológicas.
-
-**Mi forma de trabajar**
-
-El lenguaje es una herramienta; lo que realmente importa es el problema. Por eso elijo la tecnología que mejor se adapta a cada proyecto.
-
-**En qué estoy ahora**
-
-Desarrollo proyectos propios, exploro nuevas tecnologías y fortalezco mis conocimientos en **ingeniería de software, desarrollo web, sistemas y ciberseguridad**.
+Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnologías y fortaleciendo mis conocimientos en **ingeniería de software, desarrollo web, sistemas y ciberseguridad**.
 
 ---
 
@@ -183,7 +175,7 @@ Desarrollo proyectos propios, exploro nuevas tecnologías y fortalezco mis conoc
 
 ## ✍️ Artículos & Comunidad
 
-Escribo y participo en comunidades donde comparto conocimientos y experiencias sobre programación y tecnología.
+Comparto conocimientos, experiencias y contenido relacionado con programación y tecnología en diferentes plataformas.
 
 <p>
   <a href="https://dev.to/arcanus47">
@@ -203,13 +195,13 @@ Escribo y participo en comunidades donde comparto conocimientos y experiencias s
 
 ### 🚀 CH Solutions
 
-**Agencia de desarrollo de software que crea aplicaciones funcionales y soluciones tecnológicas.**
+**Agencia de desarrollo de software enfocada en crear aplicaciones funcionales y soluciones tecnológicas.**
 
 🔗 [chsolutionsoficial.github.io](https://chsolutionsoficial.github.io/)
 
 ### 💼 Portafolio
 
-Conoce mis proyectos, mi experiencia y mi trabajo como desarrollador.
+Una muestra de mis proyectos, experiencia y trabajo como desarrollador.
 
 🔗 [arcanus47.github.io](https://arcanus47.github.io/)
 
@@ -217,7 +209,7 @@ Conoce mis proyectos, mi experiencia y mi trabajo como desarrollador.
 
 ## 📫 Contacto
 
-¿Tienes un proyecto o una idea de colaboración? Hablemos de software y tecnología:
+Si quieres hablar sobre desarrollo de software, tecnología, proyectos o posibles colaboraciones:
 
 <p>
   <a href="mailto:cheremycheco@gmail.com">
