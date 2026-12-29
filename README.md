@@ -1,7 +1,3 @@
-<p align="center">
-  <a href="https://arcanus47.github.io/"><img src="banner.png" width="100%" alt="Cheremi Checo Domínguez, Software Developer y fundador de CH Solutions"></a>
-</p>
-
 <h1 align="center">Hola, soy Cheremi Checo Domínguez 👋</h1>
 
 <p align="center">
@@ -16,50 +12,46 @@
 </p>
 
 <p align="center">
-  <a href="#-sobre-mí">Sobre mí</a> •
-  <a href="#-especialidades">Especialidades</a> •
-  <a href="#️-tecnologías">Tecnologías</a> •
-  <a href="#-github-activity">Actividad</a> •
-  <a href="#-contacto">Contacto</a>
+  <img src="banner.png" width="100%" alt="Cheremi Checo Domínguez, Software Developer y fundador de CH Solutions">
 </p>
 
 ---
 
 ## 👨‍💻 Sobre mí
 
-Soy **desarrollador de software** con experiencia en desarrollo **backend, frontend, aplicaciones de escritorio, soluciones web y bases de datos**, además de un creciente enfoque en **ciberseguridad**.
+Soy **desarrollador de software** y fundador de **CH Solutions**. Desarrollo **backend, frontend, aplicaciones de escritorio, soluciones web y bases de datos**, con un enfoque creciente en **ciberseguridad**.
 
-Mi camino en la programación comenzó a mediados de **2012 con Java**. Desde entonces he trabajado y experimentado con diferentes lenguajes y tecnologías, incluyendo **C, C#, Visual Basic, JavaScript, Delphi, Python, SQL y Assembly**.
+**Mi trayectoria**
 
-Entre **2019 y 2021** profundicé especialmente en **C# y Python**, y desde 2021 Python se convirtió en una de mis principales herramientas para desarrollar aplicaciones y soluciones de software. Aun así, considero que el lenguaje es una herramienta y el problema es lo que realmente importa; por eso utilizo la tecnología que mejor se adapta a cada proyecto.
+Empecé a programar a mediados de **2012 con Java**. Desde entonces he trabajado y experimentado con **C, C#, Visual Basic, JavaScript, Delphi, Python, SQL y Assembly**, entre otras tecnologías.
 
-En **2021** comencé mi etapa como freelancer, trabajando inicialmente en Fiverr hasta 2023 y posteriormente en Upwork.
+Entre **2019 y 2021** profundicé especialmente en **C# y Python**, y desde 2021 Python es una de mis principales herramientas para crear aplicaciones y soluciones de software.
 
-En **julio de 2023** fundé **[CH Solutions](https://chsolutionsoficial.github.io/)**, una iniciativa enfocada en el desarrollo de software y la creación de soluciones tecnológicas.
+En **2021** comencé como freelancer en Fiverr, donde trabajé hasta 2023, y posteriormente continué en Upwork.
 
-Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnologías y fortaleciendo mis conocimientos en **ingeniería de software, desarrollo web, sistemas y ciberseguridad**.
+En **julio de 2023** fundé **[CH Solutions](https://chsolutionsoficial.github.io/)**, una iniciativa dedicada al desarrollo de software y a la creación de soluciones tecnológicas.
+
+**Mi forma de trabajar**
+
+El lenguaje es una herramienta; lo que realmente importa es el problema. Por eso elijo la tecnología que mejor se adapta a cada proyecto.
+
+**En qué estoy ahora**
+
+Desarrollo proyectos propios, exploro nuevas tecnologías y fortalezco mis conocimientos en **ingeniería de software, desarrollo web, sistemas y ciberseguridad**.
 
 ---
 
 ## 🚀 Especialidades
 
-<table>
-  <tr>
-    <td width="33%" align="center">🐍 Desarrollo Backend con Python</td>
-    <td width="33%" align="center">🌐 Desarrollo Web</td>
-    <td width="33%" align="center">🖥️ Aplicaciones de Escritorio</td>
-  </tr>
-  <tr>
-    <td width="33%" align="center">📱 Desarrollo de aplicaciones</td>
-    <td width="33%" align="center">🗄️ Diseño y gestión de bases de datos</td>
-    <td width="33%" align="center">🔐 Ciberseguridad</td>
-  </tr>
-  <tr>
-    <td width="33%" align="center">⚙️ Automatización y herramientas de software</td>
-    <td width="33%" align="center">🐧 Sistemas Linux</td>
-    <td width="33%" align="center">🧩 Diseño y desarrollo de soluciones a medida</td>
-  </tr>
-</table>
+* 🐍 Desarrollo Backend con Python
+* 🌐 Desarrollo Web
+* 🖥️ Aplicaciones de Escritorio
+* 📱 Desarrollo de aplicaciones
+* 🗄️ Diseño y gestión de bases de datos
+* 🔐 Ciberseguridad
+* ⚙️ Automatización y herramientas de software
+* 🐧 Sistemas Linux
+* 🧩 Diseño y desarrollo de soluciones a medida
 
 ---
 
@@ -67,7 +59,7 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 ### 💻 Lenguajes & Frameworks
 
-<p align="center">
+<p>
   <a href="https://www.python.org/">
     <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python">
   </a>
@@ -102,7 +94,7 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 ### 🗄️ Bases de Datos
 
-<p align="center">
+<p>
   <a href="https://www.sqlite.org/">
     <img src="https://skillicons.dev/icons?i=sqlite" height="48" alt="SQLite">
   </a>
@@ -114,7 +106,7 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 ### 🔧 Herramientas & Entorno
 
-<p align="center">
+<p>
   <a href="https://code.visualstudio.com/">
     <img src="https://skillicons.dev/icons?i=vscode" height="48" alt="Visual Studio Code">
   </a>
@@ -137,7 +129,7 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 ### 🐧 Sistemas Operativos
 
-<p align="center">
+<p>
   <a href="https://www.microsoft.com/windows">
     <img src="https://skillicons.dev/icons?i=windows" height="48" alt="Windows">
   </a>
@@ -171,7 +163,7 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=arcanus47&theme=dark&hide_border=true"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=arcanus47&theme=dark&hide_border=true"
     alt="GitHub Streak"
   />
 </p>
@@ -191,9 +183,9 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 ## ✍️ Artículos & Comunidad
 
-Comparto conocimientos, experiencias y contenido relacionado con programación y tecnología en diferentes plataformas.
+Escribo y participo en comunidades donde comparto conocimientos y experiencias sobre programación y tecnología.
 
-<p align="center">
+<p>
   <a href="https://dev.to/arcanus47">
     <img src="dev.svg" height="48" alt="DEV Community">
   </a>
@@ -211,13 +203,13 @@ Comparto conocimientos, experiencias y contenido relacionado con programación y
 
 ### 🚀 CH Solutions
 
-**Agencia de desarrollo de software enfocada en crear aplicaciones funcionales y soluciones tecnológicas.**
+**Agencia de desarrollo de software que crea aplicaciones funcionales y soluciones tecnológicas.**
 
 🔗 [chsolutionsoficial.github.io](https://chsolutionsoficial.github.io/)
 
 ### 💼 Portafolio
 
-Una muestra de mis proyectos, experiencia y trabajo como desarrollador.
+Conoce mis proyectos, mi experiencia y mi trabajo como desarrollador.
 
 🔗 [arcanus47.github.io](https://arcanus47.github.io/)
 
@@ -225,9 +217,9 @@ Una muestra de mis proyectos, experiencia y trabajo como desarrollador.
 
 ## 📫 Contacto
 
-Si quieres hablar sobre desarrollo de software, tecnología, proyectos o posibles colaboraciones:
+¿Tienes un proyecto o una idea de colaboración? Hablemos de software y tecnología:
 
-<p align="center">
+<p>
   <a href="mailto:cheremycheco@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email">
   </a>
@@ -242,7 +234,7 @@ Si quieres hablar sobre desarrollo de software, tecnología, proyectos o posible
   </a>
 </p>
 
-<p align="center">
+<p>
   <a href="https://buymeacoffee.com/arcanus47">
     <img
       src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
@@ -264,15 +256,15 @@ Si quieres hablar sobre desarrollo de software, tecnología, proyectos o posible
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/arcanus47/arcanus47/output/github-contribution-grid-snake-dark.svg"
+    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/arcanus47/arcanus47/output/github-contribution-grid-snake.svg"
+    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
   />
   <img
     alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/arcanus47/arcanus47/output/github-contribution-grid-snake.svg"
+    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
   />
 </picture>
 
