@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://arcanus47.github.io/"><img src="banner.png" width="100%" alt="Cheremi Checo Domínguez, Software Developer y fundador de CH Solutions"></a>
+</p>
+
 <h1 align="center">Hola, soy Cheremi Checo Domínguez 👋</h1>
 
 <p align="center">
@@ -12,7 +16,11 @@
 </p>
 
 <p align="center">
-  <img src="header.png" alt="Cheremi Checo Domínguez">
+  <a href="#-sobre-mí">Sobre mí</a> •
+  <a href="#-especialidades">Especialidades</a> •
+  <a href="#️-tecnologías">Tecnologías</a> •
+  <a href="#-github-activity">Actividad</a> •
+  <a href="#-contacto">Contacto</a>
 </p>
 
 ---
@@ -35,15 +43,23 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 ## 🚀 Especialidades
 
-* 🐍 Desarrollo Backend con Python
-* 🌐 Desarrollo Web
-* 🖥️ Aplicaciones de Escritorio
-* 📱 Desarrollo de aplicaciones
-* 🗄️ Diseño y gestión de bases de datos
-* 🔐 Ciberseguridad
-* ⚙️ Automatización y herramientas de software
-* 🐧 Sistemas Linux
-* 🧩 Diseño y desarrollo de soluciones a medida
+<table>
+  <tr>
+    <td width="33%" align="center">🐍 Desarrollo Backend con Python</td>
+    <td width="33%" align="center">🌐 Desarrollo Web</td>
+    <td width="33%" align="center">🖥️ Aplicaciones de Escritorio</td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">📱 Desarrollo de aplicaciones</td>
+    <td width="33%" align="center">🗄️ Diseño y gestión de bases de datos</td>
+    <td width="33%" align="center">🔐 Ciberseguridad</td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">⚙️ Automatización y herramientas de software</td>
+    <td width="33%" align="center">🐧 Sistemas Linux</td>
+    <td width="33%" align="center">🧩 Diseño y desarrollo de soluciones a medida</td>
+  </tr>
+</table>
 
 ---
 
@@ -51,7 +67,7 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 ### 💻 Lenguajes & Frameworks
 
-<p>
+<p align="center">
   <a href="https://www.python.org/">
     <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python">
   </a>
@@ -86,7 +102,7 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 ### 🗄️ Bases de Datos
 
-<p>
+<p align="center">
   <a href="https://www.sqlite.org/">
     <img src="https://skillicons.dev/icons?i=sqlite" height="48" alt="SQLite">
   </a>
@@ -98,7 +114,7 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 ### 🔧 Herramientas & Entorno
 
-<p>
+<p align="center">
   <a href="https://code.visualstudio.com/">
     <img src="https://skillicons.dev/icons?i=vscode" height="48" alt="Visual Studio Code">
   </a>
@@ -121,7 +137,7 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 ### 🐧 Sistemas Operativos
 
-<p>
+<p align="center">
   <a href="https://www.microsoft.com/windows">
     <img src="https://skillicons.dev/icons?i=windows" height="48" alt="Windows">
   </a>
@@ -155,7 +171,7 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 <p align="center">
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=arcanus47&theme=dark&hide_border=true"
+    src="https://streak-stats.demolab.com/?user=arcanus47&theme=dark&hide_border=true"
     alt="GitHub Streak"
   />
 </p>
@@ -177,7 +193,7 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 Comparto conocimientos, experiencias y contenido relacionado con programación y tecnología en diferentes plataformas.
 
-<p>
+<p align="center">
   <a href="https://dev.to/arcanus47">
     <img src="dev.svg" height="48" alt="DEV Community">
   </a>
@@ -211,7 +227,7 @@ Una muestra de mis proyectos, experiencia y trabajo como desarrollador.
 
 Si quieres hablar sobre desarrollo de software, tecnología, proyectos o posibles colaboraciones:
 
-<p>
+<p align="center">
   <a href="mailto:cheremycheco@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email">
   </a>
@@ -226,7 +242,7 @@ Si quieres hablar sobre desarrollo de software, tecnología, proyectos o posible
   </a>
 </p>
 
-<p>
+<p align="center">
   <a href="https://buymeacoffee.com/arcanus47">
     <img
       src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
@@ -248,15 +264,15 @@ Si quieres hablar sobre desarrollo de software, tecnología, proyectos o posible
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
+    srcset="https://raw.githubusercontent.com/arcanus47/arcanus47/output/github-contribution-grid-snake-dark.svg"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
+    srcset="https://raw.githubusercontent.com/arcanus47/arcanus47/output/github-contribution-grid-snake.svg"
   />
   <img
     alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
+    src="https://raw.githubusercontent.com/arcanus47/arcanus47/output/github-contribution-grid-snake.svg"
   />
 </picture>
 
