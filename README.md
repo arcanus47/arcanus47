@@ -15,15 +15,6 @@
   <img src="banner.png" width="100%" alt="Cheremi Checo Domínguez">
 </p>
 
-<p align="center">
-  <a href="#-sobre-mí">Sobre mí</a> •
-  <a href="#-experiencia">Experiencia</a> •
-  <a href="#️-tecnologías">Tecnologías</a> •
-  <a href="#-ch-solutions">CH Solutions</a> •
-  <a href="#-proyectos-propios">Proyectos</a> •
-  <a href="#-contacto">Contacto</a>
-</p>
-
 ---
 
 ## 👨‍💻 Sobre mí
@@ -42,35 +33,17 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 ---
 
-## 💼 Experiencia
-
-| Rol | Dónde | Qué hago |
-|---|---|---|
-| **Tech Lead Manager** | Los Alamos Investments Group S.R.L. | Dirijo proyectos y el equipo de desarrollo, diseño la arquitectura y programo |
-| **CEO y desarrollador principal** | [CH Solutions](https://chsolutionsoficial.github.io/) | Dirijo proyectos y desarrollo aplicaciones de escritorio a medida |
-| **Desarrollador freelance** | Fiverr y Upwork | Atención directa a clientes, automatización y software de gestión |
-
----
-
 ## 🚀 Especialidades
 
-<table>
-  <tr>
-    <td width="33%" align="center">🐍 Desarrollo Backend con Python</td>
-    <td width="33%" align="center">🌐 Desarrollo Web</td>
-    <td width="33%" align="center">🖥️ Aplicaciones de Escritorio</td>
-  </tr>
-  <tr>
-    <td width="33%" align="center">📱 Desarrollo de aplicaciones</td>
-    <td width="33%" align="center">🗄️ Diseño y gestión de bases de datos</td>
-    <td width="33%" align="center">🔐 Ciberseguridad</td>
-  </tr>
-  <tr>
-    <td width="33%" align="center">⚙️ Automatización y herramientas de software</td>
-    <td width="33%" align="center">🐧 Sistemas Linux</td>
-    <td width="33%" align="center">🧩 Diseño y desarrollo de soluciones a medida</td>
-  </tr>
-</table>
+* 🐍 Desarrollo Backend con Python
+* 🌐 Desarrollo Web
+* 🖥️ Aplicaciones de Escritorio
+* 📱 Desarrollo de aplicaciones
+* 🗄️ Diseño y gestión de bases de datos
+* 🔐 Ciberseguridad
+* ⚙️ Automatización y herramientas de software
+* 🐧 Sistemas Linux
+* 🧩 Diseño y desarrollo de soluciones a medida
 
 ---
 
@@ -78,7 +51,7 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
 
 ### 💻 Lenguajes & Frameworks
 
-<p align="center">
+<p>
   <a href="https://www.python.org/">
     <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python">
   </a>
@@ -109,16 +82,11 @@ Actualmente continúo desarrollando proyectos propios, explorando nuevas tecnolo
   <a href="https://www.djangoproject.com/">
     <img src="https://skillicons.dev/icons?i=django" height="48" alt="Django">
   </a>
-  <a href="https://developer.mozilla.org/es/docs/Web/JavaScript">
-    <img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript">
-  </a>
 </p>
-
-Para aplicaciones de escritorio trabajo con **Tkinter, CustomTkinter y PyQt**.
 
 ### 🗄️ Bases de Datos
 
-<p align="center">
+<p>
   <a href="https://www.sqlite.org/">
     <img src="https://skillicons.dev/icons?i=sqlite" height="48" alt="SQLite">
   </a>
@@ -130,7 +98,7 @@ Para aplicaciones de escritorio trabajo con **Tkinter, CustomTkinter y PyQt**.
 
 ### 🔧 Herramientas & Entorno
 
-<p align="center">
+<p>
   <a href="https://code.visualstudio.com/">
     <img src="https://skillicons.dev/icons?i=vscode" height="48" alt="Visual Studio Code">
   </a>
@@ -149,18 +117,11 @@ Para aplicaciones de escritorio trabajo con **Tkinter, CustomTkinter y PyQt**.
   <a href="https://www.anaconda.com/">
     <img src="https://skillicons.dev/icons?i=anaconda" height="48" alt="Anaconda">
   </a>
-  <a href="https://build-system.fman.io">
-    <img src="qt_designer.ico" height="48" alt="Qt Designer">
-  </a>
-  <a href="https://www.notion.so/">
-    <img src="https://skillicons.dev/icons?i=notion" height="48" alt="Notion">
-  </a>
-  <a href="https://trello.com/"><img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" height="48" alt="Trello"></a>
 </p>
 
 ### 🐧 Sistemas Operativos
 
-<p align="center">
+<p>
   <a href="https://www.microsoft.com/windows">
     <img src="https://skillicons.dev/icons?i=windows" height="48" alt="Windows">
   </a>
@@ -183,147 +144,6 @@ Para aplicaciones de escritorio trabajo con **Tkinter, CustomTkinter y PyQt**.
 
 ---
 
-## 🏢 CH Solutions
-
-**Agencia de desarrollo de software enfocada en crear aplicaciones funcionales y soluciones tecnológicas.** Es una microagencia que colabora con especialistas independientes según cada proyecto y trabaja en remoto o presencial en República Dominicana.
-
-| Servicio | Incluye |
-|---|---|
-| Software a medida | Aplicaciones y herramientas creadas según tus procesos y objetivos |
-| Sistemas de gestión | Soluciones administrativas y de productividad |
-| Automatización | Menos tareas repetitivas |
-| Prototipos y MVP | Validar ideas antes de invertir más |
-| Mejora y mantenimiento | Optimizar y ampliar software existente |
-| Web y landing pages | Sitios adaptables para servicios y productos |
-| Asesoría técnica | Herramientas, arquitectura y estrategia |
-| Gestión de proyectos | Del análisis a la entrega |
-
-🔗 [chsolutionsoficial.github.io](https://chsolutionsoficial.github.io/)
-
----
-
-## 📦 Software de CH Solutions
-
-| Producto | Para qué sirve | Obtener |
-|---|---|---|
-| **KeySecure** | Genera contraseñas seguras y únicas | [SourceForge](https://sourceforge.net/projects/keysecure/) |
-| **TaskControl** | Gestor de tareas y prioridades | [SourceForge](https://sourceforge.net/projects/task-control/) |
-| **PixelCode** | Editor de código ligero para Python | [SourceForge](https://sourceforge.net/projects/pixelcode/) |
-| **FileConverterX** | Convierte archivos entre distintos formatos | [SourceForge](https://sourceforge.net/projects/fileconverterx/) |
-| **MyFinancePal** | Finanzas personales: ingresos y gastos | [Descargar](https://mega.nz/folder/kWRjSLLS#sTq2iMuWnxRbhHBI2UPh2Q) |
-| **ZipLite** | Compresor y descompresor ZIP | [CH Solutions](https://chsolutionsoficial.github.io/) |
-
----
-
-## 🧪 Proyectos propios
-
-| Proyecto | Descripción |
-|---|---|
-| [**Lox Launcher**](https://sourceforge.net/projects/lox-launcher/) | Launcher para jugar a Minecraft de manera gratuita |
-| [**CherOS**](https://sourceforge.net/projects/cheros/) | Distribución GNU/Linux basada en antiX-22 |
-| [**Northem**](https://github.com/arcanus47/Northem) | Framework CSS ligero y modular |
-| [**CherCoin**](https://github.com/arcanus47/CherCoin) | Criptomoneda experimental con blockchain |
-| [**LoxBasic**](https://loxbasic394781747.wordpress.com/) | Lenguaje de programación estructurado propio |
-| [**Intérprete Matemático**](https://github.com/arcanus47/Interprete-Matematico) | Operaciones matemáticas básicas |
-
-También creé **CH Solutions Academy**, una plataforma educativa con cursos y recursos para quienes empiezan a programar.
-
----
-
-## 🤝 Trabajos para clientes
-
-| Proyecto | Tipo |
-|---|---|
-| [Los Alamos Investments Group](https://losalamosinvestmentsgroup.com/) | Plataforma de gestión de inversiones |
-| [Fundación Lesly & Hermanos](https://fundacionleslyyhermanos.org/) | Sitio institucional |
-| International BPO Services | Web corporativa BPO |
-| AtoZ Solutions | Plataforma corporativa BPO y Contact Center |
-| [Servicios Hermanos Claudio](https://servicioshermanosclaudio.github.io/) | Plataforma web |
-| [SoftStrategic](https://softstrategicoficial.github.io/) | Solución digital |
-| [Mejia Agro360](https://mejiaagro360.github.io/) | Web de agrotecnología |
-
----
-
-## 🎓 Formación
-
-**Universidad Autónoma de Santo Domingo (UASD)**: estudios universitarios en curso.
-
-- **Ciberseguridad:** Técnico en Seguridad Informática y Análisis de Riesgos (Fundación Carlos Slim); Introducción y Fundamentos de Ciberseguridad (Cisco Networking Academy).
-- **Programación:** Java, niveles básico e intermedio (Cursa); Java y BlueJ (Udemy).
-- **Tecnología:** Cloud Computing (Google Actívate); Técnico en Mantenimiento de Equipos Informáticos (ITEVO).
-- **Gestión:** Emprendimiento (Cisco Networking Academy); Método Harvard de Negociación (Instituto Europeo de Posgrado).
-
----
-
-## 📚 Libros digitales
-
-| Libro | Contenido |
-|---|---|
-| [**Introducción a Algoritmos**](https://go.hotmart.com/F99609420R?dp=1) | Lógica y construcción de algoritmos |
-| [**Python Estructurado**](https://go.hotmart.com/M99642305B?dp=1) | Programación estructurada en Python |
-| [**Python Orientado a Objetos**](https://go.hotmart.com/R99642963V?dp=1) | El paradigma orientado a objetos en Python |
-
----
-
-## ✍️ Artículos & Comunidad
-
-Comparto conocimientos, experiencias y contenido relacionado con programación y tecnología en diferentes plataformas.
-
-<p align="center">
-  <a href="https://dev.to/arcanus47">
-    <img src="dev.svg" height="48" alt="DEV Community">
-  </a>
-  <a href="https://es.stackoverflow.com/users/422628/arcanus47">
-    <img src="stackoverflow.svg" height="48" alt="Stack Overflow">
-  </a>
-  <a href="https://es.quora.com/profile/Cheremi-Checo-Dom%C3%ADnguez">
-    <img src="quora.svg" height="48" alt="Quora">
-  </a>
-</p>
-
----
-
-## 🌐 Portafolio
-
-Una muestra de mis proyectos, experiencia y trabajo como desarrollador.
-
-🔗 [arcanus47.github.io](https://arcanus47.github.io/)
-
----
-
-## 📫 Contacto
-
-Si quieres hablar sobre desarrollo de software, tecnología, proyectos o posibles colaboraciones:
-
-<p align="center">
-  <a href="mailto:cheremycheco@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email">
-  </a>
-  <a href="https://www.linkedin.com/in/cheremichecodominguez/">
-    <img src="linkedin.svg" height="48" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/arcanus47">
-    <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub">
-  </a>
-  <a href="https://www.instagram.com/cheremycheco/">
-    <img src="instagram.svg" height="48" alt="Instagram">
-  </a>
-  <a href="https://wa.me/18299850082"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="48" alt="WhatsApp"></a>
-</p>
-
-<p align="center">
-  <a href="https://buymeacoffee.com/arcanus47">
-    <img
-      src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
-      height="45"
-      width="170"
-      alt="Buy Me a Coffee"
-    />
-  </a>
-</p>
-
----
-
 ## 📊 GitHub Activity
 
 <p align="center">
@@ -335,7 +155,7 @@ Si quieres hablar sobre desarrollo de software, tecnología, proyectos o posible
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=arcanus47&theme=dark&hide_border=true"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=arcanus47&theme=dark&hide_border=true"
     alt="GitHub Streak"
   />
 </p>
@@ -353,6 +173,72 @@ Si quieres hablar sobre desarrollo de software, tecnología, proyectos o posible
 
 ---
 
+## ✍️ Artículos & Comunidad
+
+Comparto conocimientos, experiencias y contenido relacionado con programación y tecnología en diferentes plataformas.
+
+<p>
+  <a href="https://dev.to/arcanus47">
+    <img src="dev.svg" height="48" alt="DEV Community">
+  </a>
+  <a href="https://es.stackoverflow.com/users/422628/arcanus47">
+    <img src="stackoverflow.svg" height="48" alt="Stack Overflow">
+  </a>
+  <a href="https://es.quora.com/profile/Cheremi-Checo-Dom%C3%ADnguez">
+    <img src="quora.svg" height="48" alt="Quora">
+  </a>
+</p>
+
+---
+
+## 🌐 Proyectos & Presencia
+
+### 🚀 CH Solutions
+
+**Agencia de desarrollo de software enfocada en crear aplicaciones funcionales y soluciones tecnológicas.**
+
+🔗 [chsolutionsoficial.github.io](https://chsolutionsoficial.github.io/)
+
+### 💼 Portafolio
+
+Una muestra de mis proyectos, experiencia y trabajo como desarrollador.
+
+🔗 [arcanus47.github.io](https://arcanus47.github.io/)
+
+---
+
+## 📫 Contacto
+
+Si quieres hablar sobre desarrollo de software, tecnología, proyectos o posibles colaboraciones:
+
+<p>
+  <a href="mailto:cheremycheco@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email">
+  </a>
+  <a href="https://www.linkedin.com/in/cheremichecodominguez/">
+    <img src="linkedin.svg" height="48" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/arcanus47">
+    <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub">
+  </a>
+  <a href="https://www.instagram.com/cheremycheco/">
+    <img src="instagram.svg" height="48" alt="Instagram">
+  </a>
+</p>
+
+<p>
+  <a href="https://buymeacoffee.com/arcanus47">
+    <img
+      src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
+      height="45"
+      width="170"
+      alt="Buy Me a Coffee"
+    />
+  </a>
+</p>
+
+---
+
 <div align="center">
 
 ### 💡 "Construyendo soluciones, aprendiendo constantemente y convirtiendo ideas en software."
@@ -362,15 +248,15 @@ Si quieres hablar sobre desarrollo de software, tecnología, proyectos o posible
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/arcanus47/arcanus47/output/github-contribution-grid-snake-dark.svg"
+    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/arcanus47/arcanus47/output/github-contribution-grid-snake.svg"
+    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
   />
   <img
     alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/arcanus47/arcanus47/output/github-contribution-grid-snake.svg"
+    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
   />
 </picture>
 
